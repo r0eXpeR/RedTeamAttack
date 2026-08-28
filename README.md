@@ -17,6 +17,7 @@
 * [2021.01.19] - [Railgun是一款GUI界面的渗透工具，综合类的扫描工具](https://github.com/lz520520/railgun)
 * [2021.01.19] - [OneForAll是一款功能强大的子域收集工具](https://github.com/shmilylty/OneForAll)
 * [2021.01.20] - [dirsearch - Web path scanner 目录扫描工具](https://github.com/maurosoria/dirsearch)
+* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous AI penetration testing platform: 50+ offensive tools across web, cloud, AD and Kubernetes, self-hosted, the model never receives your real IPs or credentials.
 * [2021.01.20] - [ffuf 用Go编写的模糊测试工具](https://github.com/ffuf/ffuf)
 * [2021.01.20] - [用Rust编写的快速，简单，递归的内容发现工具](https://github.com/epi052/feroxbuster)
 
